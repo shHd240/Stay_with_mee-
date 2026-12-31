@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stay with me</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Amiri&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="lock">
+  <h1>Stay<br><small>i made this for you</small><br>with me!</h1>
+  <form id="form">
+    <input id="pass" type="password" inputmode="numeric" placeholder="Enter date...">
+    <button type="button" id="enter">Enter</button>
+  </form>
+  <p id="error"></p>
+</section>
+
+<video id="bg" src="background.mp4" poster="background.jpg" muted loop playsinline hidden></video>
+<main id="page" hidden>
+  <h2>Stay with me</h2>
+
+  <div id="envelope">
+    <div id="flap"></div>
+    <button id="seal" aria-label="افتح الجواب">♥</button>
+    <div id="letter" dir="rtl"><h3 dir="ltr">My cookies,</h3><p id="text"></p></div>
+    <img class="lily" src="lily.png" alt="">
+    <div class="strip"><img src="strip1.jpg" alt=""><img src="strip2.jpg" alt=""><img src="strip3.jpg" alt=""></div>
+    <div class="hearts"><img src="heart1.jpg" alt=""><img src="heart2.jpg" alt=""></div>
+  </div>
+  <p class="hint">Tap the heart...</p>
+
+  <div class="calendar">
+    <div class="photo"><img src="calendar.jpg" alt=""></div>
+    <h3>January</h3><p>2027</p>
+    <div id="days"></div>
+  </div>
+
+  <h2>I love you</h2>
+  <div id="gallery"></div>
+
+  <h2 class="song-title">★ Favorite Song ★</h2>
+  <div class="record"><img src="cover.jpg" alt=""></div>
+  <div class="player">
+    <b>However far away</b><span>Adele</span>
+    <input id="seek" type="range" value="0" min="0" max="100" step="0.1">
+    <div class="row time"><span id="now">0:00</span><span id="total">0:00</span></div>
+    <div class="row controls"><button id="back">⏮</button><button id="play">▶</button><button id="next">⏭</button></div>
+    <div class="row">🔈<input id="volume" type="range" min="0" max="1" step="0.05" value="0.8">🔊</div>
+  </div>
+  <div class="flower"><p>The most unforgettable memory to me. ✨</p><img src="bouquet.png" alt=""></div>
+  <section id="heart">
+    <p class="guide" dir="rtl">دوس ع النجمه ال بتلمع يا كوكي</p>
+    <svg id="stars" viewBox="-20 -18 40 39" aria-label="نجوم على شكل قلب"></svg>
+    <img id="star-photo" src="star10.jpg" alt="" hidden>
+    <p id="sentence" dir="rtl" aria-live="polite"></p>
+  </section>
+</main>
+
+<audio id="song" src="song.mp3" loop></audio>
+<script src="script.js"></script>
+</body>
+</html>
